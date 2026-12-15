@@ -23,10 +23,10 @@
 <meta name="twitter:description" content="Geoffrey Fonga leads enterprise AI transformation. Conference speaker and advisor on AI strategy, governance and adoption, VP of AI Transformation at BECU and founder of Groupe Fonga.">
 <meta name="twitter:image" content="https://geoffreyfonga.com/images/og-image.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="preload" as="image" type="image/webp" imagesrcset="/images/geoffrey-fonga-400.webp 400w, /images/geoffrey-fonga-667.webp 667w, /images/geoffrey-fonga-900.webp 900w" imagesizes="(max-width: 900px) 300px, 420px" fetchpriority="high">
 <script>
 (function(){var h=location.hash,m={'#/about':'/about/','#/portfolio':'/portfolio/','#/advisory':'/advisory/','#/speaking':'/speaking/','#/contact':'/contact/'};if(m[h])location.replace(m[h]);})();
 </script>
@@ -41,11 +41,62 @@
    "url": "https://geoffreyfonga.com/",
    "image": "https://geoffreyfonga.com/images/geoffrey-fonga.jpg",
    "jobTitle": "Vice President, AI Transformation",
-   "worksFor": {
-    "@type": "Organization",
-    "name": "BECU",
-    "url": "https://www.becu.org"
-   },
+   "givenName": "Geoffrey",
+   "familyName": "Fonga",
+   "worksFor": [
+    {
+     "@type": "Organization",
+     "name": "BECU",
+     "url": "https://www.becu.org"
+    },
+    {
+     "@id": "https://geoffreyfonga.com/#groupe-fonga"
+    }
+   ],
+   "hasOccupation": [
+    {
+     "@type": "Occupation",
+     "name": "Vice President, AI Transformation",
+     "occupationLocation": {
+      "@type": "Country",
+      "name": "United States"
+     },
+     "skills": "AI strategy, AI governance, generative AI, agentic AI, change management, machine learning"
+    },
+    {
+     "@type": "Occupation",
+     "name": "Public speaker on enterprise AI"
+    },
+    {
+     "@type": "Occupation",
+     "name": "AI strategy advisor"
+    }
+   ],
+   "founder": [
+    {
+     "@id": "https://geoffreyfonga.com/#groupe-fonga"
+    },
+    {
+     "@id": "https://geoffreyfonga.com/#forward-africa"
+    }
+   ],
+   "hasCredential": [
+    {
+     "@type": "EducationalOccupationalCredential",
+     "credentialCategory": "degree",
+     "name": "M.S., Applied Mathematics"
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "credentialCategory": "degree",
+     "name": "M.S., Finance"
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "credentialCategory": "degree",
+     "name": "B.S., Business Administration and MIS"
+    }
+   ],
    "description": "AI and technology executive, VP of AI Transformation at BECU, founder of Groupe Fonga LLC, and conference speaker on enterprise AI.",
    "address": {
     "@type": "PostalAddress",
@@ -107,6 +158,42 @@
    "isPartOf": {
     "@id": "https://geoffreyfonga.com/#website"
    }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://geoffreyfonga.com/#groupe-fonga",
+   "name": "Groupe Fonga LLC",
+   "alternateName": "Groupe Fonga",
+   "url": "https://groupefonga.com",
+   "founder": {
+    "@id": "https://geoffreyfonga.com/#person"
+   },
+   "email": "info@groupefonga.com",
+   "description": "AI strategy, training and advisory firm founded by Geoffrey Fonga. MBE and HUB certified.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Austin",
+    "addressRegion": "TX",
+    "addressCountry": "US"
+   },
+   "sameAs": [
+    "https://fonga.ai"
+   ]
+  },
+  {
+   "@type": "NGO",
+   "@id": "https://geoffreyfonga.com/#forward-africa",
+   "name": "Forward Africa Foundation",
+   "founder": {
+    "@id": "https://geoffreyfonga.com/#person"
+   },
+   "url": "https://forwardafricafoundation.org",
+   "nonprofitStatus": "Nonprofit501c3",
+   "description": "A 501(c)(3) that funds schools, orphan care and community development across Cameroon, supporting 3,800+ children a year.",
+   "areaServed": {
+    "@type": "Country",
+    "name": "Cameroon"
+   }
   }
  ]
 }
@@ -141,7 +228,7 @@
           </div>
         </div>
         <div class="portrait load l3">
-          <img src="/images/geoffrey-fonga-800.jpg" width="667" height="1000" fetchpriority="high" alt="Geoffrey Fonga, VP of AI Transformation at BECU">
+          <picture><source type="image/webp" srcset="/images/geoffrey-fonga-400.webp 400w, /images/geoffrey-fonga-667.webp 667w, /images/geoffrey-fonga-900.webp 900w" sizes="(max-width: 900px) 300px, 420px"><img src="/images/geoffrey-fonga-800.jpg" width="667" height="1000" fetchpriority="high" alt="Geoffrey Fonga, VP of AI Transformation at BECU"></picture>
         </div>
       </div>
       <div class="stats">
@@ -155,7 +242,7 @@
 
   <section class="logos" aria-label="Organizations I have worked for">
     <p>Where I&rsquo;ve built my career</p>
-    <div class="marquee"><img src="/images/logos/becu.png" alt="BECU" width="300" height="93" loading="lazy"><img src="/images/logos/mckinsey.png" alt="McKinsey &amp; Company" width="300" height="99" loading="lazy"><img src="/images/logos/datarobot.png" alt="DataRobot" width="300" height="51" loading="lazy"><img src="/images/logos/wells-fargo.png" alt="Wells Fargo" width="156" height="150" loading="lazy"><img src="/images/logos/bank-of-america.png" alt="Bank of America" width="300" height="37" loading="lazy"><img src="/images/logos/midfirst-bank.png" alt="MidFirst Bank" width="300" height="86" loading="lazy"><span aria-hidden="true" style="display:flex"><img src="/images/logos/becu.png" alt="" width="300" height="93" loading="lazy"><img src="/images/logos/mckinsey.png" alt="" width="300" height="99" loading="lazy"><img src="/images/logos/datarobot.png" alt="" width="300" height="51" loading="lazy"><img src="/images/logos/wells-fargo.png" alt="" width="156" height="150" loading="lazy"><img src="/images/logos/bank-of-america.png" alt="" width="300" height="37" loading="lazy"><img src="/images/logos/midfirst-bank.png" alt="" width="300" height="86" loading="lazy"></span></div>
+    <div class="marquee"><img src="/images/logos/becu.png" alt="BECU" width="258" height="80" loading="lazy"><img src="/images/logos/mckinsey.png" alt="McKinsey &amp; Company" width="242" height="80" loading="lazy"><img src="/images/logos/datarobot.png" alt="DataRobot" width="300" height="51" loading="lazy"><img src="/images/logos/wells-fargo.png" alt="Wells Fargo" width="83" height="80" loading="lazy"><img src="/images/logos/bank-of-america.png" alt="Bank of America" width="300" height="37" loading="lazy"><img src="/images/logos/midfirst-bank.png" alt="MidFirst Bank" width="279" height="80" loading="lazy"><span aria-hidden="true" style="display:flex"><img src="/images/logos/becu.png" alt="" width="258" height="80" loading="lazy"><img src="/images/logos/mckinsey.png" alt="" width="242" height="80" loading="lazy"><img src="/images/logos/datarobot.png" alt="" width="300" height="51" loading="lazy"><img src="/images/logos/wells-fargo.png" alt="" width="83" height="80" loading="lazy"><img src="/images/logos/bank-of-america.png" alt="" width="300" height="37" loading="lazy"><img src="/images/logos/midfirst-bank.png" alt="" width="279" height="80" loading="lazy"></span></div>
   </section>
 
   <section class="sec">
@@ -179,11 +266,11 @@
       </div>
     </div>
     <div class="strip" id="strip">
-      <figure class="tall"><img src="/images/speaking/beyondafrica-2026-speaking.jpg" width="800" height="1200" loading="lazy" alt="Geoffrey Fonga speaking at BeyondAfrica Conference 2026"><figcaption><b>BeyondAfrica 2026</b>The Operator Advantage, Austin</figcaption></figure>
-      <figure><img src="/images/speaking/cio-room-austin-2026-panel.jpg" width="1600" height="716" loading="lazy" alt="Geoffrey Fonga on a panel at The CIO Room Austin 2026" style="object-position:20% center"><figcaption><b>The CIO Room Austin 2026</b>Doing more with less: AI and data on tighter budgets</figcaption></figure>
-      <figure><img src="/images/speaking/beyondafrica-2026-panel-stage.jpg" width="1280" height="853" loading="lazy" alt="Panel 1 on the main stage at BeyondAfrica Conference 2026"><figcaption><b>Main stage, Panel 1</b>BeyondAfrica Conference, November 2026</figcaption></figure>
+      <figure class="tall"><picture><source type="image/webp" srcset="/images/speaking/beyondafrica-2026-speaking-400.webp 400w, /images/speaking/beyondafrica-2026-speaking-800.webp 800w" sizes="(max-width: 760px) 70vw, 360px"><img src="/images/speaking/beyondafrica-2026-speaking.jpg" width="800" height="1200" loading="lazy" alt="Geoffrey Fonga speaking at BeyondAfrica Conference 2026"></picture><figcaption><b>BeyondAfrica 2026</b>The Operator Advantage, Austin</figcaption></figure>
+      <figure><picture><source type="image/webp" srcset="/images/speaking/cio-room-austin-2026-panel-640.webp 640w, /images/speaking/cio-room-austin-2026-panel-1000.webp 1000w, /images/speaking/cio-room-austin-2026-panel-1600.webp 1600w" sizes="(max-width: 760px) 85vw, 640px"><img src="/images/speaking/cio-room-austin-2026-panel.jpg" width="1600" height="716" loading="lazy" alt="Geoffrey Fonga on a panel at The CIO Room Austin 2026" style="object-position:20% center"></picture><figcaption><b>The CIO Room Austin 2026</b>Doing more with less: AI and data on tighter budgets</figcaption></figure>
+      <figure><picture><source type="image/webp" srcset="/images/speaking/beyondafrica-2026-panel-stage-640.webp 640w, /images/speaking/beyondafrica-2026-panel-stage-960.webp 960w, /images/speaking/beyondafrica-2026-panel-stage-1280.webp 1280w" sizes="(max-width: 760px) 85vw, 640px"><img src="/images/speaking/beyondafrica-2026-panel-stage.jpg" width="1280" height="853" loading="lazy" alt="Panel 1 on the main stage at BeyondAfrica Conference 2026"></picture><figcaption><b>Main stage, Panel 1</b>BeyondAfrica Conference, November 2026</figcaption></figure>
     </div>
-    <div class="wrap" style="margin-top:28px;"><a class="textlink" href="/speaking/">All talks, topics and speaker kit</a></div>
+    <div class="wrap" style="margin-top:28px;"><a class="textlink tap" href="/speaking/">All talks, topics and speaker kit</a></div>
   </section>
 
   <section class="sec ink" style="border-top:1px solid rgba(255,255,255,.1);">

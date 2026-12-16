@@ -296,4 +296,5 @@ picture{ display:contents; }
   .t-media{ margin-bottom:28px; }
   .t-media .inset{ right:10px; bottom:-26px; width:34%; border-width:4px; }
   .split .sticky img{ max-width:260px; }
+  .sticky{ position:static; }
 }
